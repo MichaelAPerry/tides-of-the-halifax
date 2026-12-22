@@ -1,8 +1,9 @@
 # Building and testing
 
-You need Windows x64, Python 3.12, NSIS 3 on PATH, and your own copy of Cast n Chill (Steam 1.3.1, build 174). Tested with PyInstaller 6.22.3 and NSIS 3.08.
+You need Windows x64, Python 3.12, NSIS 3 on PATH, and your own copy of Cast n Chill (Steam 1.3.1, build 174). The code and art are in `src`. Tested with PyInstaller 6.22.3 and NSIS 3.08.
 
 ```powershell
+cd src
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-build.txt
 .\.venv\Scripts\python.exe package.py
@@ -17,6 +18,7 @@ Get-FileHash .\Tides-of-the-Halifax-Setup.exe
 The tests read your installed game and change nothing. Set `CASTNCHILL` to the game folder if it is not in the default Steam location. They run on Linux or WSL as well as Windows.
 
 ```bash
+cd src
 export CASTNCHILL="/mnt/c/Program Files (x86)/Steam/steamapps/common/Cast n Chill"
 uv run --python 3.12 --with UnityPy==1.25.4 --with pillow==12.2.0 python -m unittest discover -p "test*.py"
 ```

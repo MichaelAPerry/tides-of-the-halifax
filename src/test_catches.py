@@ -14,7 +14,7 @@ OLD = ("sheepshead", "whiting", "bonnethead", "sharpnose", "blacktip", "mangrove
 
 class Roster(unittest.TestCase):
     def test_bait_tables(self):
-        root = Path(__file__).parent
+        root = Path(__file__).resolve().parent.parent
         readme = (root / "README.md").read_text().splitlines()
         guide = (root / "Guide.txt").read_text().splitlines()
         for name, _, keys in r.BAITS.values():

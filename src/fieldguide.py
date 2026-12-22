@@ -56,4 +56,4 @@ def guide():
 
 
 if __name__ == "__main__":
-    guide().save("River fish.png")
+    guide().save("../River fish.png")

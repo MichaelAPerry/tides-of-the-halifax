@@ -10,4 +10,4 @@ jobs:
           python-version: "3.12"
       - run: pip install UnityPy==1.25.4 pillow==12.2.0
       # Tests that read the game's own files skip themselves here.
-      - run: python -m unittest discover -p "test*.py"
+      - run: python -m unittest discover -s src -p "test*.py"

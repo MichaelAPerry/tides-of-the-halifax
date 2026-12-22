@@ -24,7 +24,7 @@ Section
  SetOutPath "$INSTDIR"
  File "dist\Tides.exe"
  File "ThirdParty.txt"
- File "Guide.txt"
+ File "..\Guide.txt"
  WriteUninstaller "$INSTDIR\Uninstall.exe"
  CreateShortcut "$SMPROGRAMS\Tides of the Halifax.lnk" "$INSTDIR\Tides.exe"
  WriteRegStr HKCU "${KEY}" "DisplayName" "Tides of the Halifax"

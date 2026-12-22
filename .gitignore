@@ -1,0 +1,12 @@
+__pycache__/
+*.bundle*
+*.bak
+
+.venv/
+build/
+dist/
+Tides.spec
+tides.ico
+setup.bmp
+ThirdParty.txt
+Tides-of-the-Halifax-Setup.exe

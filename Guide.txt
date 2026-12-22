@@ -1,0 +1,137 @@
+TIDES OF THE HALIFAX
+An unofficial Cast n Chill expansion by Michael Perry
+Version 1.0.0 • Windows x64 • Steam 1.3.1 (174) • English
+
+Getting started
+Close Cast n Chill and let Steam finish syncing. Open Tides of the Halifax
+from the Start menu and choose Play Halifax River. The first time, it backs up
+your saves, builds the river from your own copy of the game and starts it.
+The six new spots are at the bottom of the travel map. Open the map while
+docked. If the launcher cannot find the game, choose Game folder and pick the
+folder that holds castnchill.exe.
+
+Windows may say it does not recognize the installer, because it is not signed.
+Choose More info, then Run anyway.
+
+Upgrading from an earlier build
+Install over the old one with the game closed. The next Play Halifax River
+rebuilds the expansion. Your Halifax saves stay as they are.
+
+Halifax River on the travel map
+The bottom of the travel map now shows the real river: the barrier island,
+Ponce Inlet with its lighthouse and jetties, Spruce Creek and the bridge.
+Dunlawton Bridge is on the right, then Harbour Village, Spruce Creek up its
+channel, the Lighthouse, North Jetty and Disappearing Island in the inlet.
+Choose Go as for any other spot. All five Halifax baits are free in the
+lure menu.
+
+Bait bonuses
+Live shrimp     Spotted Seatrout, Mangrove Snapper, Lane Snapper, Spadefish, Young Gag Grouper
+Frozen shrimp   Whiting, Hardhead Cat, Sail Cat, Croaker, Puffer, Sea Robin
+Fiddler crab    Sheepshead, Black Drum, Oyster Toadfish, Atlantic Stingray, Cownose Ray
+Mullet          Tarpon, Snook, Jack Crevalle, Blacktip Shark, Young Bull Shark
+Cut bait        Sharpnose Shark, Bonnethead Shark, Cutlassfish, Redfish, Lizardfish
+
+Tides
+Dawn and dusk are low water. Mud, sand and oyster bars lie bare below the
+bank, fiddlers and wading birds feed, and a raccoon may work the flats.
+Day and night are high water. The flats go under and Disappearing Island
+nearly does too. Fish sit higher in the water on the high tide and drop
+toward the channel on the low. Every species can be caught at every hour.
+
+Wind
+Gusts cross the river from left to right. Palms, mangroves and grass lean,
+wind lines run over the water and swells break higher on the North Jetty.
+
+Opening the river
+Harbour Village is open from the start. The other five are marked "?" on the
+map. Point at one to see what to catch, then put a dollar in Rusty's tip jar
+at the shop. A mark on the jar means he has something to tell you.
+  Dunlawton Bridge     sheepshead, spadefish, mangrove snapper, pinfish
+  Spruce Creek         black drum
+  Disappearing Island  redfish and lizardfish
+  Lighthouse           both rays
+  North Jetty          jack crevalle
+
+Rusty's wall and the new rod
+Two boards hang behind Rusty for the river's legends. Ask him about them.
+Old Boomer, a black drum, stirs at night under the Dunlawton Bridge. The
+Silver King, a tarpon, follows the mullet to the North Jetty at dawn and dusk.
+Land a snook, tip Rusty, and he will put the Inlet Runner on the rod rack.
+For both legends, bring a fiddler crab on the Horizon Caster, which handles
+XXL fish. In idle mode, set Settings > Idle Mode to No Restrictions, or it
+leaves legends alone, and turn Auto Lure off so it keeps your rig.
+The original game keeps its own walleye and king salmon mounts.
+
+Fish
+There are 28 catches, each found where it really lives. Sizes and weights stop
+at Florida's records where there is one. Rusty will tell you a few of the
+state's rules. Check myfwc.com before you keep a real fish.
+Mullet run at dawn and dusk, thickest at the North Jetty. Shrimp run at night.
+
+Ponce
+Choose Ponce, a brown pelican, under Players and he rides on the bow.
+
+Changing modes
+Close the game and let Steam finish syncing, then choose Play original or Play
+Halifax River. Each keeps its own saves. Halifax River starts from a copy of
+your saves, and the original game goes back to exactly where you left it.
+Nothing is merged. The switch covers every save slot of this Windows account,
+so use it with one Steam account per PC. If Steam reports a cloud conflict,
+compare the two saves before you pick one.
+
+Use the launcher each time. Starting from Steam directly runs whichever mode
+was installed last. Verify checks local game files. After an interrupted
+switch use Verify to recover before launching the game.
+
+Removal
+Close the game and choose Remove expansion. That puts the original game files
+and saves back. Then remove Tides of the Halifax in Windows Settings > Apps >
+Installed apps. Your save backups are kept.
+
+Backups
+Save backups opens the local snapshots under
+%LOCALAPPDATA%\Tides of the Halifax\Backups
+Copies of the original game files stay beside the game's data. If the game
+updates, the launcher stops rather than guess. Wait for a new version of the
+expansion, and do not force old files over a new version of the game.
+
+This is a fan project. It is not made or endorsed by Wombat Brawler, and it
+needs your own copy of Cast n Chill.
+
+CREDITS
+
+Code by Claude Code and Codex, directed by Michael Perry. The art is generated.
+
+Gemini Nano Banana 3 was used for the title art (tides.jpg), the clouds, the
+Harbour Village condominiums and covered pier, plants, birds, Ponce, the five
+bait icons and the first 13 fish besides the mangrove snapper. The Halifax
+area card is the game's own Icewater card, relettered and repainted. The
+snapper sprite was made with Gemini 3.1 Flash Image.
+The new catch, shorebird and lagoon sheets were generated with Nano Banana 3
+through ElevenLabs. They include the walking blue crab and the bank fiddlers.
+The bottlenose dolphins (dolphins.png) and the river props (props1.png,
+props2.png: mangroves, palms, pines, pilings, oyster bars, spoil island,
+channel marker) were made with Nano Banana 3 through ElevenLabs. The
+dolphins leap on the game's animation tracks where its otters were; the
+props repaint Safety Cove's near and middle layers. The Ponce Inlet beam,
+the splashes and all motion are drawn in code. The travel map stretch, the low
+tide ground, sea oats, raccoon, wind lines and jetty spray are also Nano Banana 3
+through ElevenLabs. So are the jetty rocks, anglers, fiddlers, mullet and
+shrimp (jetty.png), six more catches (catches2.png) and the alligator, turtle,
+ibis and other wildlife (wild.png), the sea robin and toadfish (catches3.png),
+the wingbeats and swimming strokes (cycles.png), the Dunlawton Bridge, drawn from
+a Wikimedia Commons photo of the real one (bridge.png), and the cars and boats
+(traffic.png). The Inlet Runner is the game's own blue rod,
+recoloured on your PC.
+
+Photographs used as references for the generated art, from Wikimedia Commons:
+Dunlawton Bridge, "POCauseway 0911" by Gamweb (CC BY-SA 3.0). Ponce Inlet
+shore, "Ponce Inlet" by James Roberts (CC BY-SA 3.0). Lighthouse, "Ponce Inlet
+Lighthouse 2018" (CC0). Marina, "Daytonabeachstsouth" by Egveitekki (public domain).
+Spruce Creek, "Spruce Creek River" by Steven Pignataro (CC BY-SA 3.0). Jetty,
+"Ponce de Leon Inlet Beach as viewed from the Lighthouse Point Park" by
+speleobyte (CC BY 3.0). Sandbars, "Ponce Inlet, New Smyrna Beach" by Ola
+Christian Gundelsby (CC BY-SA 2.0). Stone crab and horseshoe crab, Andrea
+Westmoreland (CC BY-SA 2.0). The Harbour Village pier and condominiums are
+from Michael Perry's own photos.
